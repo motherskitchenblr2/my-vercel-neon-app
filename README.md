@@ -49,7 +49,7 @@ Run `vercel env pull` to fetch the environment variables from your Vercel projec
 Alternatively, obtain the database connection string from the Connection Details widget on the [Neon Dashboard](https://console.neon.tech/) and add it to the `.env` file:
 
 ```txt
-DATABASE_URL=<postgres://user:pass@host/db>
+DATABASE_URL=<***REDACTED:database-url-with-password***
 ```
 
 #### Set the Better Auth environment variables
